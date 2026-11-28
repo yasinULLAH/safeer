@@ -1,10 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Payroll Amendment Form</title>
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Payroll Amendment Form</title>
+<style>
         @page {
             size: A4 landscape;
             margin: 10mm;
@@ -130,115 +131,109 @@
             width: 150px;
         }
     </style>
-</head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
 <body>
-
-    <div class="toolbar no-print">
-        <span style="float: left; line-height: 32px;">Editable Payroll Form - Click any text or box to edit. Click 'Export to PDF' for high-resolution output.</span>
-        <button class="btn" onclick="window.print()">🖨️ Export to PDF / Print</button>
-    </div>
-
-    <div class="header-section">
-        <div class="header-left">
-            <div style="width: 40px; height: 40px; border: 1px solid #000; text-align: center; line-height: 40px; margin-bottom: 10px; font-size: 8px;">[LOGO]</div>
-            <div style="font-size: 10px; font-weight: bold;">PAYROLL SYSTEM</div>
-            <div style="font-size: 9px;">(AMENDMENT FORM (GENERAL DATE)</div>
-            <br>
-            <div class="code-row">
-                <div class="code-label">DDO<br>Code</div>
-                <div class="box-grid">
-                    <div class="box-cell editable-area" contenteditable="true">B</div>
-                    <div class="box-cell editable-area" contenteditable="true">U</div>
-                    <div class="box-cell editable-area" contenteditable="true"></div>
-                    <div class="box-cell editable-area" contenteditable="true"></div>
-                    <div class="box-cell editable-area" contenteditable="true"></div>
-                </div>
-            </div>
-            <div class="code-row">
-                <div class="code-label">Sub-DDO<br>Code</div>
-                <div class="box-grid">
-                    <div class="box-cell editable-area" contenteditable="true">0</div>
-                    <div class="box-cell editable-area" contenteditable="true">0</div>
-                    <div class="box-cell editable-area" contenteditable="true">0</div>
-                </div>
-            </div>
+<div class="toolbar no-print">
+<span style="float: left; line-height: 32px;">Editable Payroll Form - Click any text or box to edit. Click 'Export to PDF' for high-resolution output.</span>
+<button class="btn" onclick="window.print()">🖨️ Export to PDF / Print</button>
+</div>
+<div class="header-section">
+<div class="header-left">
+<div style="width: 40px; height: 40px; border: 1px solid #000; text-align: center; line-height: 40px; margin-bottom: 10px; font-size: 8px;">[LOGO]</div>
+<div style="font-size: 10px; font-weight: bold;">PAYROLL SYSTEM</div>
+<div style="font-size: 9px;">(AMENDMENT FORM (GENERAL DATE)</div>
+<br/>
+<div class="code-row">
+<div class="code-label">DDO<br/>Code</div>
+<div class="box-grid">
+<div class="box-cell editable-area" contenteditable="true">B</div>
+<div class="box-cell editable-area" contenteditable="true">U</div>
+<div class="box-cell editable-area" contenteditable="true"></div>
+<div class="box-cell editable-area" contenteditable="true"></div>
+<div class="box-cell editable-area" contenteditable="true"></div>
+</div>
+</div>
+<div class="code-row">
+<div class="code-label">Sub-DDO<br/>Code</div>
+<div class="box-grid">
+<div class="box-cell editable-area" contenteditable="true">0</div>
+<div class="box-cell editable-area" contenteditable="true">0</div>
+<div class="box-cell editable-area" contenteditable="true">0</div>
+</div>
+</div>
+</div>
+<div class="header-center editable-area" contenteditable="true">
+            OFFICE OF THE PRINCIPAL GOVT: DEGREE COLLEGE                       BANNU
         </div>
-        
-        <div class="header-center editable-area" contenteditable="true">
-            OFFICE OF THE PRINCIPAL GOVT: DEGREE COLLEGE &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; BANNU
-        </div>
-        
-        <div class="header-right">
-            <div style="font-weight: bold; font-size: 10px;">FORM PAY FO 2</div>
-            <div style="font-size: 10px; margin-top: 5px;">DATE: <span class="editable-area" contenteditable="true">___/___/2018</span></div>
-            <div style="font-size: 10px;">Page <span class="editable-area" contenteditable="true">______</span></div>
-        </div>
-    </div>
-
-    <div class="function-code-container">
-        <div style="font-size: 10px; margin-right: 10px; text-align: left;">Detailed Dept:<br>Function Code:</div>
-        <div class="box-grid">
-            <div class="box-cell editable-area" contenteditable="true">0</div>
-            <div class="box-cell editable-area" contenteditable="true">9</div>
-            <div class="box-cell editable-area" contenteditable="true">3</div>
-            <div class="box-cell editable-area" contenteditable="true">1</div>
-            <div class="box-cell editable-area" contenteditable="true">0</div>
-            <div class="box-cell editable-area" contenteditable="true">1</div>
-            <div class="box-cell editable-area" contenteditable="true"></div>
-            <div class="box-cell editable-area" contenteditable="true"></div>
-        </div>
-    </div>
-
-    <table>
-        <thead>
-            <tr>
-                <th class="col-left">National ID Card Number /<br>Personal Number</th>
-                <th class="col-name">Name</th>
-                <th class="col-field">Field<br>Id</th>
-                <th class="col-contents">New Contents</th>
-                <th class="col-date">Effective Date</th>
-                <th class="col-remarks">Remarks</th>
-            </tr>
-        </thead>
-        <tbody id="table-body">
-            <!-- Row 1: ID -->
-            <tr>
-                <td style="padding:0">
-                    <table class="inner-table"><tr>
-                        <td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td>
-                        <td style="border-right:1px solid #000; border-left:1px solid #000;">-</td>
-                        <td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td>
-                        <td style="border-right:1px solid #000; border-left:1px solid #000;">-</td>
-                        <td contenteditable="true"></td>
-                    </tr></table>
-                </td>
-                <td class="editable-area" contenteditable="true" style="font-weight:bold;">Safeer Ullah</td>
-                <td class="editable-area" contenteditable="true"></td>
-                <td class="editable-area" contenteditable="true" style="text-align: center; font-weight: bold;">Adjustment</td>
-                <td style="padding:0">
-                    <table class="inner-table" style="border-left:1px solid #000; border-right:1px solid #000; font-weight:bold;"><tr>
-                        <td contenteditable="true">0</td><td contenteditable="true">1</td><td contenteditable="true">0</td><td contenteditable="true">6</td>
-                        <td contenteditable="true">2</td><td contenteditable="true">0</td><td contenteditable="true">2</td><td contenteditable="true">6</td>
-                    </tr></table>
-                </td>
-                <td rowspan="16" class="col-remarks editable-area" contenteditable="true">
+<div class="header-right">
+<div style="font-weight: bold; font-size: 10px;">FORM PAY FO 2</div>
+<div style="font-size: 10px; margin-top: 5px;">DATE: <span class="editable-area" contenteditable="true">___/___/2018</span></div>
+<div style="font-size: 10px;">Page <span class="editable-area" contenteditable="true">______</span></div>
+</div>
+</div>
+<div class="function-code-container">
+<div style="font-size: 10px; margin-right: 10px; text-align: left;">Detailed Dept:<br/>Function Code:</div>
+<div class="box-grid">
+<div class="box-cell editable-area" contenteditable="true">0</div>
+<div class="box-cell editable-area" contenteditable="true">9</div>
+<div class="box-cell editable-area" contenteditable="true">3</div>
+<div class="box-cell editable-area" contenteditable="true">1</div>
+<div class="box-cell editable-area" contenteditable="true">0</div>
+<div class="box-cell editable-area" contenteditable="true">1</div>
+<div class="box-cell editable-area" contenteditable="true"></div>
+<div class="box-cell editable-area" contenteditable="true"></div>
+</div>
+</div>
+<table>
+<thead>
+<tr>
+<th class="col-left">National ID Card Number /<br/>Personal Number</th>
+<th class="col-name">Name</th>
+<th class="col-field">Field<br/>Id</th>
+<th class="col-contents">New Contents</th>
+<th class="col-date">Effective Date</th>
+<th class="col-remarks">Remarks</th>
+</tr>
+</thead>
+<tbody id="table-body">
+<!-- Row 1: ID -->
+<tr>
+<td style="padding:0">
+<table class="inner-table"><tr>
+<td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td>
+<td style="border-right:1px solid #000; border-left:1px solid #000;">-</td>
+<td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td>
+<td style="border-right:1px solid #000; border-left:1px solid #000;">-</td>
+<td contenteditable="true"></td>
+</tr></table>
+</td>
+<td class="editable-area" contenteditable="true" style="font-weight:bold;">Safeer Ullah</td>
+<td class="editable-area" contenteditable="true"></td>
+<td class="editable-area" contenteditable="true" style="text-align: center; font-weight: bold;">Adjustment</td>
+<td style="padding:0">
+<table class="inner-table" style="border-left:1px solid #000; border-right:1px solid #000; font-weight:bold;"><tr>
+<td contenteditable="true">0</td><td contenteditable="true">1</td><td contenteditable="true">0</td><td contenteditable="true">6</td>
+<td contenteditable="true">2</td><td contenteditable="true">0</td><td contenteditable="true">2</td><td contenteditable="true">6</td>
+</tr></table>
+</td>
+<td class="col-remarks editable-area" contenteditable="true" rowspan="16">
                     Appointed as Junior Clerk in BPS-11 Office Order No . CA-VII/Est: Section /ETEA Recruitment 2026/Posting 8044-128 dated 12/05/2026 S/Book Charge Report and Medical Attached .
                 </td>
-            </tr>
-            <!-- Row 2: Personal No -->
-            <tr>
-                <td class="editable-area" contenteditable="true"><b>Personal No.</b></td>
-                <td class="editable-area" contenteditable="true"><b>Junior Clerk</b></td>
-                <td class="editable-area center" contenteditable="true">0001</td>
-                <td style="padding:0">
-                    <table class="inner-table"><tr>
-                        <td contenteditable="true">P</td><td contenteditable="true">A</td><td contenteditable="true">Y</td><td contenteditable="true">-</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true">2</td><td contenteditable="true">5</td><td contenteditable="true">2</td><td contenteditable="true">6</td><td contenteditable="true">8</td><td contenteditable="true">/</td><td contenteditable="true">-</td>
-                    </tr></table>
-                </td>
-                <td style="padding:0"><table class="inner-table"><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></td>
-            </tr>
-            <!-- Rows 3-15 generated via JS for compactness in source, or hardcoded. Let's hardcode a few for exact match -->
-            <script>
+</tr>
+<!-- Row 2: Personal No -->
+<tr>
+<td class="editable-area" contenteditable="true"><b>Personal No.</b></td>
+<td class="editable-area" contenteditable="true"><b>Junior Clerk</b></td>
+<td class="editable-area center" contenteditable="true">0001</td>
+<td style="padding:0">
+<table class="inner-table"><tr>
+<td contenteditable="true">P</td><td contenteditable="true">A</td><td contenteditable="true">Y</td><td contenteditable="true">-</td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true"></td><td contenteditable="true">2</td><td contenteditable="true">5</td><td contenteditable="true">2</td><td contenteditable="true">6</td><td contenteditable="true">8</td><td contenteditable="true">/</td><td contenteditable="true">-</td>
+</tr></table>
+</td>
+<td style="padding:0"><table class="inner-table"><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table></td>
+</tr>
+<!-- Rows 3-15 generated via JS for compactness in source, or hardcoded. Let's hardcode a few for exact match -->
+<script>
                 const rowData = [
                     ["<b>Regular Pay fixed in BPS-11</b>", "", "1550", "S,P,A,-,-,-,-,-,-,-,-,-,-,-,/,-"],
                     ["Pay <span style='float:right'>Rs. 18650</span>", "", "1001", "H,R,A,-,-,-,-,-,3,7,6,4,/,-"],
@@ -302,14 +297,12 @@
                     tbody.appendChild(tr);
                 });
             </script>
-        </tbody>
-    </table>
-
-    <div class="footer">
-        <div>Prepared by <span class="sig-line editable-area" contenteditable="true"></span></div>
-        <div style="text-align: center;">Page Totals:-<br>Audited /Checked by <span class="sig-line editable-area" contenteditable="true"></span></div>
-        <div>Entered/Verified by <span class="sig-line editable-area" contenteditable="true"></span></div>
-    </div>
-
-</body>
+</tbody>
+</table>
+<div class="footer">
+<div>Prepared by <span class="sig-line editable-area" contenteditable="true"></span></div>
+<div style="text-align: center;">Page Totals:-<br/>Audited /Checked by <span class="sig-line editable-area" contenteditable="true"></span></div>
+<div>Entered/Verified by <span class="sig-line editable-area" contenteditable="true"></span></div>
+</div>
+<script src="./pwa-register.js" type="module"></script></body>
 </html>
